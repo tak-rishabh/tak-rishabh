@@ -33,7 +33,7 @@
 ## 🌐 Connect with me  
 📞 **Contact:** +91 9079708558  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishabh%20Tak-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rishabh-tak)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishabh%20Tak-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishabh-tak-1176a4372)  
 
 ---
 
